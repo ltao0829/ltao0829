@@ -1,4 +1,4 @@
-# 👋 Hi, I'm LiuTao (@ltao0829)
+# 👋 Hi,
 
 <p align="center">
   <a href="https://ltao0829.github.io/my-personal-site/">
